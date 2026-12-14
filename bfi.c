@@ -1,7 +1,7 @@
 /*	C99 interpreter for Brainfuck
  *	Written by DIY Labs. Licensed under the MIT license.
  *
- *	Pass in the path to a Brainfuck program as the first argument. Any inputs after that will be passed to it."
+ *	Pass in the path to a Brainfuck program as the first argument. Any inputs after that will be passed to it.
  *
  */
 
