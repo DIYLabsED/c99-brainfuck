@@ -1,0 +1,12 @@
+A basic Brainfuck interpreter written in C99.
+
+Brainfuck is an esoteric programming language, which in modern times is mostly used for the lolz.
+See https://en.wikipedia.org/wiki/Brainfuck for details on the language itself.
+
+The interpreter takes in a path to the Brainfuck program through the first argument. stdin is passed to the program, anything it outputs is written to stdout.
+It doesn't do any safety checks, so expect segfaults whenever you annoy it :P
+Additionally, this is not fully standards-compliant Brainfuck, things like EOF are not properly handled.
+
+An example Hello World program is given, at examples/hello-world.bf.
+
+GLHF !
